@@ -1,0 +1,272 @@
+--- Demo 1: displayInfo() through a Person reference ---
+Patient P-1
+  ID: 1 | Name: Aruzhan Seitkali | Age: 34
+  Diagnosis: Arrhythmia | Balance: 5000.00
+Patient P-2
+  ID: 2 | Name: Timur Akhmetov | Age: 52
+  Diagnosis: Migraine | Balance: 12500.00
+Patient P-3
+  ID: 3 | Name: Alina Kim | Age: 7
+  Diagnosis: Bronchitis | Balance: 3200.00
+Doctor D-4
+  ID: 4 | Name: Marat Ospanov | Age: 47
+  Specialization: Cardiology | Salary: 650000.00
+Doctor D-5
+  ID: 5 | Name: Elena Petrova | Age: 39
+  Specialization: Neurology | Salary: 580000.00
+Doctor D-6
+  ID: 6 | Name: Dana Iskakova | Age: 31
+  Specialization: Pediatrics | Salary: 470000.00
+
+--- Demo 2: toString() overridden from Object ---
+Patient{id=1, name='Aruzhan Seitkali', age=34, diagnosis='Arrhythmia', outstandingBalance=5000.0}
+
+--- Demo 3: a doctor's change is visible in the appointment ---
+Before: Appointment{Date: 2027-01-11 | Time: 11:00 | Room: 310, patient=Timur Akhmetov, doctor=Elena Petrova (Neurology)}
+After:  Appointment{Date: 2027-01-11 | Time: 11:00 | Room: 310, patient=Timur Akhmetov, doctor=Elena Petrova (Neurosurgery)}
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Patient ID: Charge amount: Success: charge added.
+Current balance of Aruzhan Seitkali: 7000.00
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Patient ID: Payment amount: Success: payment accepted.
+Current balance of Aruzhan Seitkali: 4000.00
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Patient ID: Payment amount: Error: payment rejected. The amount must be positive and not greater than the balance.
+Current balance of Aruzhan Seitkali: 4000.00
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Patient ID: Charge amount: Error: charge rejected. The amount must be a positive number.
+Current balance of Aruzhan Seitkali: 4000.00
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Patient ID: Charge amount: Error: charge rejected. The amount must be a positive number.
+Current balance of Aruzhan Seitkali: 4000.00
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Patient ID: Charge amount: Error: charge rejected. The amount must be a positive number.
+Current balance of Aruzhan Seitkali: 4000.00
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Patient ID: Charge amount: Error: charge rejected. The amount must be a positive number.
+Current balance of Aruzhan Seitkali: 4000.00
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Person ID: Error: person with this ID was not found.
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Person ID: Doctor D-4
+  ID: 4 | Name: Marat Ospanov | Age: 47
+  Specialization: Cardiology | Salary: 650000.00
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Patient ID: Error: patient with this ID was not found.
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Error: choose a number from 0 to 8.
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Error: choose a number from 0 to 8.
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Doctor ID: New specialization: Success: specialization is now Interventional Cardiology.
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Doctor ID: New specialization: Error: specialization cannot be blank. Nothing was changed.
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: === Department: Heart and Brain Center ===
+Doctor D-4
+  ID: 4 | Name: Marat Ospanov | Age: 47
+  Specialization: Interventional Cardiology | Salary: 650000.00
+Doctor D-5
+  ID: 5 | Name: Elena Petrova | Age: 39
+  Specialization: Neurosurgery | Salary: 580000.00
+=== Department: Children's Department ===
+Doctor D-6
+  ID: 6 | Name: Dana Iskakova | Age: 31
+  Specialization: Pediatrics | Salary: 470000.00
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: === Appointment ===
+Date: 2027-01-11 | Time: 09:30 | Room: 204
+Patient P-1
+  ID: 1 | Name: Aruzhan Seitkali | Age: 34
+  Diagnosis: Arrhythmia | Balance: 4000.00
+Doctor D-4
+  ID: 4 | Name: Marat Ospanov | Age: 47
+  Specialization: Interventional Cardiology | Salary: 650000.00
+=== Appointment ===
+Date: 2027-01-11 | Time: 11:00 | Room: 310
+Patient P-2
+  ID: 2 | Name: Timur Akhmetov | Age: 52
+  Diagnosis: Migraine | Balance: 12500.00
+Doctor D-5
+  ID: 5 | Name: Elena Petrova | Age: 39
+  Specialization: Neurosurgery | Salary: 580000.00
+=== Appointment ===
+Date: 2027-01-12 | Time: 14:15 | Room: 105
+Patient P-3
+  ID: 3 | Name: Alina Kim | Age: 7
+  Diagnosis: Bronchitis | Balance: 3200.00
+Doctor D-6
+  ID: 6 | Name: Dana Iskakova | Age: 31
+  Specialization: Pediatrics | Salary: 470000.00
+
+===== Hospital Management System =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Your choice: Goodbye!
